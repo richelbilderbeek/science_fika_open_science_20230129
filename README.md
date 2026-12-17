@@ -1,5 +1,7 @@
 # science_fika_talk
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/science_fika_open_science_20230129/).
+
 My talk for [Science Fika](https://www.sciencefika.se/) in Uppsala
 on 2023-01-29.
 
